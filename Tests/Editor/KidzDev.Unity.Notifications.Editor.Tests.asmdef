@@ -1,0 +1,13 @@
+{
+  "name": "KidzDev.Unity.Notifications.Editor.Tests",
+  "rootNamespace": "KidzDev.Unity.Notifications.Tests",
+  "references": [
+    "KidzDev.Unity.Notifications",
+    "UniTask",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

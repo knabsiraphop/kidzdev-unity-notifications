@@ -1,0 +1,9 @@
+{
+  "name": "KidzDev.Unity.Notifications.Editor",
+  "rootNamespace": "KidzDev.Unity.Notifications.Editor",
+  "references": [
+    "KidzDev.Unity.Notifications"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

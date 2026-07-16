@@ -1,0 +1,26 @@
+{
+  "name": "com.kidzdev.unity.notifications",
+  "version": "0.1.0",
+  "displayName": "KidzDev Unity Notifications",
+  "description": "Cross-platform local notification scheduler over com.unity.mobile.notifications. One facade + INotificationScheduler seam replaces per-platform #if branching; NotificationId derives both Android int and iOS string identities from a single key so the two can never be hand-mapped out of sync. Typed PermissionDenied result (no more permission-wait hangs), facade-level idempotency (cancel-before-reschedule for one-shots, keep-existing for repeating), and cached async launch-notification inspection for deep-link routing.",
+  "unity": "6000.0",
+  "author": {
+    "name": "KidzDev"
+  },
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.11",
+    "com.unity.mobile.notifications": "2.4.3"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Schedule/cancel one-shot and daily notifications, run the permission flow, and read back the launch notification that opened the app.",
+      "path": "Samples~/Demo"
+    },
+    {
+      "displayName": "Firebase Messaging Adapter",
+      "description": "Optional FCM (push) adapter: token retrieval and routing a foreground data message into a local notification via Notifications.Schedule(...). Requires the Firebase Messaging Unity SDK installed separately; not bundled.",
+      "path": "Samples~/FirebaseMessagingAdapter"
+    }
+  ]
+}

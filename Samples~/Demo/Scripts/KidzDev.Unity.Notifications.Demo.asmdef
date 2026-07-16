@@ -1,0 +1,10 @@
+{
+  "name": "KidzDev.Unity.Notifications.Demo",
+  "rootNamespace": "KidzDev.Unity.Notifications.Demo",
+  "references": [
+    "KidzDev.Unity.Notifications",
+    "UniTask",
+    "Unity.TextMeshPro"
+  ],
+  "autoReferenced": false
+}

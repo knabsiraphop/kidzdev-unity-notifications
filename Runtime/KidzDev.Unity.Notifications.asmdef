@@ -1,0 +1,10 @@
+{
+  "name": "KidzDev.Unity.Notifications",
+  "rootNamespace": "KidzDev.Unity.Notifications",
+  "references": [
+    "UniTask",
+    "Unity.Notifications.Android",
+    "Unity.Notifications.iOS"
+  ],
+  "autoReferenced": true
+}
